@@ -978,6 +978,7 @@ tools:
 - name: mothur_sffinfo
   owner: iuc
   revisions:
+  - 3e3c5bc40175
   - 51d7c2486a68
   tool_panel_section_label: Mothur
 - name: fastq_combiner
