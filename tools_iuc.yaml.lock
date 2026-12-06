@@ -1198,6 +1198,7 @@ tools:
   owner: iuc
   revisions:
   - 507d59b036c5
+  - 56c8992e77a9
   - 7075b7a5441b
   - 8621b220c13e
   tool_panel_section_label: Annotation
@@ -2551,6 +2552,7 @@ tools:
   - 917339196fdf
   - bebf7360eb55
   - bf227aa7551f
+  - dc7b6fe88114
   - fb5081261c10
   tool_panel_section_label: Convert Formats
 - name: gfa_to_fa
@@ -3852,6 +3854,7 @@ tools:
 - name: trimmomatic
   owner: pjbriggs
   revisions:
+  - 1e48c8ed7790
   - 75a3b8da8e76
   - 771554c05a0b
   - 835d5ebf270d
@@ -4307,6 +4310,7 @@ tools:
   - 03a801ded645
   - 0622d99c2619
   - 067dcb71f976
+  - 0734d971d74f
   - 07f675a7ac2e
   - 0f3b3813b6ae
   - 18eed8fa7f23
@@ -4435,6 +4439,7 @@ tools:
   revisions:
   - 067592b6b312
   - 21e491ad532a
+  - 5589b888ae50
   - 58124285e462
   - 86ec2f06de3c
   - 94fe43e75ddc
@@ -4741,6 +4746,7 @@ tools:
   - 73b8cb5bddcd
   - 83c573f2e73c
   - 99ace6c1ff57
+  - ac35afe595d4
   - c0b740d23adc
   - cfb0595f9842
   - d1d39c72b755
@@ -7042,6 +7048,7 @@ tools:
   - 372361b7e1fd
   - 54aa421c2911
   - 7157accd23d0
+  - 7f7689a53f0a
   - 965f73e77296
   - 9902c85117a4
   - c2f471480624
@@ -7063,6 +7070,7 @@ tools:
   - 8165eab19456
   - 81ada02ffe46
   - 8dfcdbeaeed8
+  - 9bc211a24285
   - a0713a10c9f6
   - a0c4b280e67c
   - a248ec535518
@@ -7161,6 +7169,7 @@ tools:
   - 53a019316350
   - 65d52c693b8e
   - 7209f32a9e9d
+  - 8b378cf02acd
   - 97b1540b4830
   - b907a3c0434f
   - bef32ef81f43
@@ -7984,6 +7993,7 @@ tools:
   - 4200c24b6dbf
   - 64eae97f252f
   - 78a6a4c8e81c
+  - 9e72a5c00b58
   - ac58b06d1721
   - ca77484b8afb
   - f13bead2278d
@@ -8000,6 +8010,7 @@ tools:
   - 8acbd74a9790
   - 9efd90c80e98
   - c359ab0d2d11
+  - f52ec347dd7a
   - f6193afa8e0c
   tool_panel_section_label: Metagenomic Analysis
 - name: mgnify_pipelines_toolkit_mapseq_to_asv_table
@@ -8013,12 +8024,14 @@ tools:
   - c1811fa799a0
   - d7a50f1dae96
   - e66bb0da5e3c
+  - ec4d57ff6951
   tool_panel_section_label: Metagenomic Analysis
 - name: mgnify_pipelines_toolkit_permute_primers
   owner: iuc
   revisions:
   - 1af026d56f6a
   - 36b83018f194
+  - 37c48a725e99
   - 44951788b7e9
   - 65fbfc763629
   - 6abfa54050e0
@@ -8037,6 +8050,7 @@ tools:
   - 6a02f769bf1c
   - 989443308ec9
   - e3f7d2db6d1e
+  - f96caedf9c5e
   tool_panel_section_label: Metagenomic Analysis
 - name: mgnify_pipelines_toolkit_rev_comp_se_primers
   owner: iuc
@@ -8049,6 +8063,7 @@ tools:
   - 63e98b3ac7c4
   - 9cd95e085933
   - d1fd44811b29
+  - e900b1816bdb
   tool_panel_section_label: Metagenomic Analysis
 - name: plasflow
   owner: iuc
@@ -8328,6 +8343,7 @@ tools:
   - 37ab2cfedac4
   - 70b492856e17
   - 7834132949bc
+  - 8550c4b62403
   - 9053a39d7994
   tool_panel_section_label: Metagenomic Analysis
 - name: kmer2stats
@@ -10387,6 +10403,7 @@ tools:
   - 12c40c8c86db
   - 18505fe2bdb1
   - 1c4402b9244d
+  - 5972da718355
   - a95960a63220
   - d6cddc06aeae
   - db25ec99c3ea
@@ -10397,6 +10414,7 @@ tools:
   owner: iuc
   revisions:
   - 0e9e7fcdd543
+  - 2d54f4700496
   - 551f8c9bc4cf
   - 6a87478ed985
   - 72b5e9dda577
@@ -10410,6 +10428,7 @@ tools:
 - name: medaka_variant
   owner: iuc
   revisions:
+  - 08b033151e5c
   - 0f5f4a208660
   - 16fc9856b20a
   - 19f3b583a9b3
@@ -11023,6 +11042,7 @@ tools:
   - 6f04f22bba43
   - a21e02af4488
   - ae402c31b9f1
+  - c4269f63b172
   tool_panel_section_label: Phylogenetics
 - name: fastreer_fasta2dist
   owner: iuc
@@ -11031,11 +11051,13 @@ tools:
   - a9c255c50d83
   - c41888919080
   - cb7eb614c1cb
+  - d142fef3e79c
   tool_panel_section_label: Phylogenetics
 - name: fastreer_vcf2dist
   owner: iuc
   revisions:
   - 08a48e2d34ee
+  - 16df156e35a5
   - 9a5686edd8e1
   - a0fbb6b9a194
   - dc5fbb86dd4d
@@ -11046,6 +11068,7 @@ tools:
   - 030d802b3706
   - 20dfb6d71724
   - 5ea9b32aaef6
+  - 6f33d395e377
   - fdce1cf130cd
   tool_panel_section_label: Phylogenetics
 - name: hybpiper
@@ -11580,6 +11603,7 @@ tools:
   revisions:
   - 2f47a294ef49
   - 6034c3f3ecf0
+  - dbff7bb80ed8
   tool_panel_section_label: Phylogenetics
 - name: picrust2_hsp
   owner: iuc
@@ -11587,11 +11611,13 @@ tools:
   - 3b133b8d578a
   - 6eafc1e01a8c
   - 84d4390cbd3a
+  - 916c904ce5b4
   tool_panel_section_label: Phylogenetics
 - name: picrust2_metagenome_pipeline
   owner: iuc
   revisions:
   - 415cb5d91168
+  - 4aaf5d77cf8e
   - 709adbfcf308
   tool_panel_section_label: Phylogenetics
 - name: picrust2_pathway_pipeline
@@ -11601,10 +11627,12 @@ tools:
   - 80c3d1d9559e
   - f53beb324696
   - fc95788aff90
+  - fe4e5e601f14
   tool_panel_section_label: Phylogenetics
 - name: picrust2_pipeline
   owner: iuc
   revisions:
+  - 2e9121c80f6a
   - 323e5669975a
   - 540aedfc81c7
   - d6bb2e3febda
@@ -11612,6 +11640,7 @@ tools:
 - name: picrust2_place_seqs
   owner: iuc
   revisions:
+  - 2d01dd57e39d
   - 680fb3eb574c
   - 73b56418e7f4
   tool_panel_section_label: Phylogenetics
@@ -11620,6 +11649,7 @@ tools:
   revisions:
   - 677f3c8db525
   - 881f2faa5fe7
+  - dcb46e05dab9
   tool_panel_section_label: Phylogenetics
 - name: raxml
   owner: iuc
@@ -16237,6 +16267,7 @@ tools:
   - 3d9253661554
   - 4a1e678b9570
   - 54acd5139cab
+  - 59d38c697809
   - 630e1f44a843
   - 640c0b8cc8bf
   - 948903a8555d
@@ -16254,6 +16285,7 @@ tools:
   - 7e7e80991682
   - 95e88f407e86
   - a09398bc953a
+  - c9f44c4d91b4
   - cd5d77d118f2
   - dda5772507b2
   - e78fe0649ed4
@@ -16263,6 +16295,7 @@ tools:
   revisions:
   - 1980b199b14a
   - 2b618ed582da
+  - 35853abaadbe
   - 53b22b7dff19
   - 571e71f18b4f
   - 5a98e780fe72
@@ -16283,6 +16316,7 @@ tools:
   - 55c855236438
   - 5b9314d73110
   - 71d12e50c520
+  - 906ecc297977
   - a57b20e33cff
   - b805b7058e56
   - d17f930148a5
@@ -16704,6 +16738,7 @@ tools:
   owner: iuc
   revisions:
   - 1439dface5bf
+  - c78c1a3e0934
 - name: data_manager_pharokka
   owner: iuc
   revisions:
@@ -16722,6 +16757,7 @@ tools:
   revisions:
   - 10232d2b5062
   - 3a3cb74b3f6e
+  - 64be9bba44f4
   - 750d902de22c
   - b2a92f75fda8
   - e7b39a7e0024

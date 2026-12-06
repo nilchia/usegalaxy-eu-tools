@@ -514,6 +514,7 @@ tools:
   revisions:
   - 000f171afabb
   - 4fd6e8b051e9
+  - 51400b964f6a
   - 9b8fc55cb9eb
   - b0f2d3b4a278
   - caea9ee1ffac
@@ -582,12 +583,14 @@ tools:
   - 3b8fa4ea9727
   - 3fbbea66522d
   - 679e4ede1191
+  - 7260394d42da
   - 9afec58b2bf9
   - ab2372b0d73d
   tool_panel_section_label: Machine Learning
 - name: keras_model_builder
   owner: bgruening
   revisions:
+  - 0581dcfc466b
   - 65571555c486
   - 66d7efc06000
   - 772e0e89fc68
@@ -608,6 +611,7 @@ tools:
   - 08b52ffcd2b4
   - 1046cf73236b
   - 1f1fc37cfb42
+  - 4d6281c141d5
   - 7f26886839f1
   - 8a794e6d3388
   - f22a9297440f
@@ -627,6 +631,7 @@ tools:
   - e1317b5502fa
   - efa16475990a
   - f1b9a42d6809
+  - f7e7b133945f
   tool_panel_section_label: Machine Learning
 - name: ml_visualization_ex
   owner: bgruening
@@ -635,6 +640,7 @@ tools:
   - 1588f9076e32
   - 1d2a478bb514
   - 21730620a849
+  - 40097499798c
   - 553b147da4e9
   - 5f9c0e99016f
   - 72c0d2747dc9
@@ -658,6 +664,7 @@ tools:
   - a2d7bdd4e705
   - b237f27a8afc
   - b6c2289292fa
+  - cbf36b5ec2c1
   - db511406350a
   - eae46976fbb8
   tool_panel_section_label: Machine Learning
@@ -679,6 +686,7 @@ tools:
   - bc0117538945
   - bf5b6f5a18ed
   - c33145a815ee
+  - cce2623e64ee
   - dc66f89ba2a2
   tool_panel_section_label: Machine Learning
 - name: sklearn_clf_metrics
@@ -689,6 +697,7 @@ tools:
   - 3cd0dbc038ec
   - 44f0ce9488fb
   - 4cae0397fcdb
+  - 4e57fc04604d
   - 5f9ef68756bc
   - 68afcd163b3d
   - 80ca74b1cb36
@@ -715,6 +724,7 @@ tools:
   - 9ac0b78c6b6d
   - a432f7a41307
   - b0c31e126fa1
+  - b7c7c9da1f82
   - c72131b8fc7a
   - d6b8103c909c
   - dde13d557dc4
@@ -730,6 +740,7 @@ tools:
   - 385a9ac83d56
   - 3e2921875c58
   - 4335cec181ba
+  - 49ad99846957
   - 4ee087eeda62
   - 686d0c3e3b62
   - 75bcb7c19fcf
@@ -754,6 +765,7 @@ tools:
   - 398c7e90ded2
   - 39ae276e75d9
   - 53616c8b0865
+  - 6ece71719df2
   - 841a6cc5fc58
   - a07ab242b0b5
   - ab4249158912
@@ -774,6 +786,7 @@ tools:
   - 9fda0b82f419
   - aa243478bb94
   - ad297a5397a0
+  - ad90ba983391
   - c411ff569a26
   - d0352e8b4c10
   - e19359b23e54
@@ -797,12 +810,14 @@ tools:
   - a79e439ac817
   - dd786bc16fdb
   - e918f33f7d4f
+  - f02b9a8fd24c
   - fcadeadd51ae
   tool_panel_section_label: Machine Learning
 - name: sklearn_fitted_model_eval
   owner: bgruening
   revisions:
   - 2e69c6de354e
+  - 4518afec4129
   - 4a1cd790e323
   - 69f627250dea
   - 6ff5b1978b0c
@@ -820,6 +835,7 @@ tools:
   revisions:
   - 2fc89dcd41c8
   - 40f4447733b2
+  - 4c5081dab096
   - 57938c2f6ef5
   - 67881a837f46
   - 84dad16ed802
@@ -840,6 +856,7 @@ tools:
   revisions:
   - 1e006ebbcaf5
   - 549937c7349c
+  - 64cb53131333
   - 9b067af194b7
   - ac52a5916963
   - d6fccdb87bf3
@@ -856,6 +873,7 @@ tools:
   - 27f8bd20a936
   - a459c68692ca
   - a46f6d5ea764
+  - ab0c4cb885a7
   - c12485d058aa
   - d562708bb095
   - f04f39a6825d
@@ -864,6 +882,7 @@ tools:
   owner: bgruening
   revisions:
   - 1c25f305db70
+  - 2118651e3949
   - 49525d37843a
   - 4cea939d7b31
   - 5dd3f77a2257
@@ -879,6 +898,7 @@ tools:
 - name: sklearn_model_validation
   owner: bgruening
   revisions:
+  - 083cd481b54c
   - 33d2606fdb3f
   - 492d34a75de6
   - 56f6ebf69ddc
@@ -910,6 +930,7 @@ tools:
   - 7f21c9e5656d
   - 900c42c3eef4
   - aa83e7e3c398
+  - b08be9b423a9
   - c030e4bb1b39
   - cd02bf168d23
   - d0efc68a3ddb
@@ -924,6 +945,7 @@ tools:
   - 2468c4e3baed
   - 27903ce9b4be
   - 37e193b3fdd7
+  - 3f47455838a9
   - 4bbaf77573ef
   - 772db6f8bc24
   - 7dd3fb35904f
@@ -951,6 +973,7 @@ tools:
   - b07416ec8d16
   - bb6290994f98
   - c84ab9ca4e5c
+  - cfe921188b81
   - d2da602b05cb
   - df87a7702f97
   - e84c0db80565
@@ -964,6 +987,7 @@ tools:
   - 3af626081467
   - 435592ba3087
   - 4a1addf7cc1e
+  - 7f782e69afd0
   - 8a82f0a52e73
   - c716b8c86c5d
   - f06ad033c114
@@ -975,6 +999,7 @@ tools:
   - 268ecaf96b68
   - 28d51b976c29
   - 31fca3ff2a46
+  - 32c09deb3897
   - 3badea963c3b
   - 4e6ada84d334
   - 5c9fb40ae174
@@ -1002,6 +1027,7 @@ tools:
   - 86c5b627ddb6
   - 871db13f0b04
   - ab2c393080f9
+  - ac87f91582d3
   - cb2cfcaf6ba8
   - e6af850a1675
   - e6f4d3d9058c
@@ -1012,6 +1038,7 @@ tools:
 - name: sklearn_searchcv
   owner: bgruening
   revisions:
+  - 1e2f30c440a4
   - 21d3e08b1a48
   - 25ab6b4e376e
   - 301e07345c93
@@ -1038,6 +1065,7 @@ tools:
   - 848d5a2bdf61
   - 9ec25da5ece0
   - ae4b593c99f8
+  - b3ee1739bd10
   - b78007bf1cb8
   - b94babda32e4
   - fb424213e9dd
@@ -1056,6 +1084,7 @@ tools:
   - 8797bedbba8e
   - 90f2d6532262
   - b7c3e9a3b954
+  - c02003b36bf8
   - da0a22cdcce7
   - de94341feadb
   - df690bb42687
@@ -1071,6 +1100,7 @@ tools:
   - 722379be2338
   - 791fa244e44d
   - 89f11e2b0673
+  - dd0598cb9c94
   - de48a91cec04
   - ec69cbe34b73
   - f86c0419af43
@@ -1088,6 +1118,7 @@ tools:
   - b3a4682eabb6
   - bde62c243b7e
   - bf2bcf7bd617
+  - d5950f9cdecb
   - dd121e960a16
   - ddc4fe317a92
   - e03a58b31c12
@@ -1096,6 +1127,7 @@ tools:
   owner: bgruening
   revisions:
   - 376dd641af44
+  - 444a0c5da66b
   - 6e25381dad5c
   - 6f7e3901728d
   - 7e0efd4eb72f
@@ -1355,6 +1387,7 @@ tools:
   - 1233363389c1
   - 6f28e90db932
   - 8e649f27aa0d
+  - 915a96a29550
   - a65296ffb4a0
   - bcfce5aac49c
   - bf28a8cff401
@@ -1532,6 +1565,7 @@ tools:
   - 42b513bed40b
   - 4807e865a946
   - 4efac966af2a
+  - 5118ae177119
   - 602b5fb7ef09
   - 648b81bca7c5
   - 923fba89da05

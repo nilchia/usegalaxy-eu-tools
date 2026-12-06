@@ -686,6 +686,7 @@ tools:
   - 70f61a4de941
   - 8797bedbba8e
   - b7c3e9a3b954
+  - c02003b36bf8
   - de94341feadb
   - df690bb42687
   - e1b37bdc5fbd
@@ -699,6 +700,7 @@ tools:
   - 7068b5fcd623
   - 86a086d2bbed
   - 86c5b627ddb6
+  - ac87f91582d3
   - cb2cfcaf6ba8
   - e6af850a1675
   - e6f4d3d9058c
@@ -708,6 +710,7 @@ tools:
 - name: sklearn_searchcv
   owner: bgruening
   revisions:
+  - 1e2f30c440a4
   - 21d3e08b1a48
   - 301e07345c93
   - 36e8d6d5d01b
@@ -733,6 +736,7 @@ tools:
   - b1eda492f063
   - bc0117538945
   - bf5b6f5a18ed
+  - cce2623e64ee
   - dc66f89ba2a2
   tool_panel_section_label: Machine Learning
 - name: sklearn_pairwise_metrics
@@ -747,6 +751,7 @@ tools:
   - a61375e306c1
   - b07416ec8d16
   - c84ab9ca4e5c
+  - cfe921188b81
   - d2da602b05cb
   - df87a7702f97
   tool_panel_section_label: Machine Learning
@@ -762,6 +767,7 @@ tools:
   - 7ae443e6217d
   - 7f21c9e5656d
   - 900c42c3eef4
+  - b08be9b423a9
   - c030e4bb1b39
   - cd02bf168d23
   tool_panel_section_label: Machine Learning
@@ -772,6 +778,7 @@ tools:
   - 1dd433d2c92c
   - 2468c4e3baed
   - 27903ce9b4be
+  - 3f47455838a9
   - 4bbaf77573ef
   - 7dd3fb35904f
   - 86d4c2b66e16
@@ -791,6 +798,7 @@ tools:
   - 360330a867f0
   - 398c7e90ded2
   - 53616c8b0865
+  - 6ece71719df2
   - 841a6cc5fc58
   - a07ab242b0b5
   - cab63604ca1d
@@ -809,6 +817,7 @@ tools:
   - a79e439ac817
   - dd786bc16fdb
   - e918f33f7d4f
+  - f02b9a8fd24c
   - fcadeadd51ae
   tool_panel_section_label: Machine Learning
 - name: sklearn_data_preprocess
@@ -822,6 +831,7 @@ tools:
   - 9452bddf21bd
   - 9ac0b78c6b6d
   - a432f7a41307
+  - b7c7c9da1f82
   - dde13d557dc4
   - eb9da067ab26
   - f2234165a453
@@ -832,6 +842,7 @@ tools:
   - 048d7bd59326
   - 0ee984c1cbd6
   - 4cae0397fcdb
+  - 4e57fc04604d
   - 68afcd163b3d
   - 80ca74b1cb36
   - 85f43dfa9ad3
@@ -845,6 +856,7 @@ tools:
   owner: bgruening
   revisions:
   - 31fca3ff2a46
+  - 32c09deb3897
   - 3badea963c3b
   - 4e6ada84d334
   - 5c9fb40ae174
@@ -864,6 +876,7 @@ tools:
   - 385a9ac83d56
   - 3e2921875c58
   - 4335cec181ba
+  - 49ad99846957
   - 4ee087eeda62
   - 78a60f884ac9
   - 87cb9cb44d1f
@@ -876,6 +889,7 @@ tools:
   revisions:
   - 2fc89dcd41c8
   - 40f4447733b2
+  - 4c5081dab096
   - 57938c2f6ef5
   - 84dad16ed802
   - 927586a18553
@@ -889,6 +903,7 @@ tools:
 - name: sklearn_model_validation
   owner: bgruening
   revisions:
+  - 083cd481b54c
   - 492d34a75de6
   - 5a26080a4f96
   - 5d5d9cc554f9
@@ -909,6 +924,7 @@ tools:
   - 29200ecec39d
   - 42b513bed40b
   - 4efac966af2a
+  - 5118ae177119
   - 602b5fb7ef09
   - 648b81bca7c5
   - 923fba89da05
@@ -1881,6 +1897,7 @@ tools:
   - a79a266b93e8
   - af00a67d3649
   - cc99eeaa9a49
+  - cf83f40e33ed
   - d413a6b6cebf
   - f708bf8ccfa7
   tool_panel_section_label: GIS Data Handling
@@ -2032,6 +2049,7 @@ tools:
   - a97a73f95025
   - cd9b7f57a163
   - d1df7aca2497
+  - f5865fefc8a5
   - f6a04c76d296
   tool_panel_section_label: Population Genomics
 - name: effective_population_size_ld_method
