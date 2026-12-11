@@ -591,71 +591,85 @@ tools:
   owner: bgruening
   revisions:
   - 0f22112bd42f
+  - ac5116207ea9
   tool_panel_section_label: Digital Humanities
 - name: mfa_validate
   owner: bgruening
   revisions:
+  - 1e4b45f573d4
   - 74350cc6d7b3
   tool_panel_section_label: Digital Humanities
 - name: mfa_train_tokenizer
   owner: bgruening
   revisions:
   - 777432aef34f
+  - 940ff03b8551
   tool_panel_section_label: Digital Humanities
 - name: mfa_train_lm
   owner: bgruening
   revisions:
+  - 162c41cb2d58
   - 7373dd65ba3a
   tool_panel_section_label: Digital Humanities
 - name: mfa_train_g2p
   owner: bgruening
   revisions:
+  - 373c0495169d
   - 3a31427a9614
   tool_panel_section_label: Digital Humanities
 - name: mfa_train_dictionary
   owner: bgruening
   revisions:
+  - db1ed6b5c282
   - e8e980390873
   tool_panel_section_label: Digital Humanities
 - name: mfa_train
   owner: bgruening
   revisions:
+  - 36ffa5cba8fc
   - c4b780d5261f
   tool_panel_section_label: Digital Humanities
 - name: mfa_tokenize
   owner: bgruening
   revisions:
   - 43ea1999e12f
+  - bd740d504c21
   tool_panel_section_label: Digital Humanities
 - name: mfa_remap_alignments
   owner: bgruening
   revisions:
+  - 0dbe57d8085e
   - c20358328484
   tool_panel_section_label: Digital Humanities
 - name: mfa_merge
   owner: bgruening
   revisions:
+  - b97a56550cee
   - ba12e1f955c6
   tool_panel_section_label: Digital Humanities
 - name: mfa_g2p
   owner: bgruening
   revisions:
   - a621816189e0
+  - bccba139d231
   tool_panel_section_label: Digital Humanities
 - name: mfa_find_oovs
   owner: bgruening
   revisions:
   - 29c6f44e2d31
+  - 44b2fc771071
   tool_panel_section_label: Digital Humanities
 - name: mfa_align
   owner: bgruening
   revisions:
+  - 2a8df11b6d59
   - f79b354ba4c0
   tool_panel_section_label: Digital Humanities
 - name: mfa_adapt
   owner: bgruening
   revisions:
   - 493244fcb6ab
+  - 53ed0216af61
   tool_panel_section_label: Digital Humanities
 - name: new_fave_extract
   owner: bgruening
@@ -1065,9 +1079,9 @@ tools:
   - 1588f9076e32
   - 1d2a478bb514
   - 21730620a849
-  - 40097499798c
   - 553b147da4e9
   - 5f9c0e99016f
+  - 72b317268335
   - 72c0d2747dc9
   - 9276346ed061
   - 947c2eacccb8
@@ -1140,11 +1154,11 @@ tools:
   - 484a98c44f00
   - 685046e0381a
   - 6c030fe29722
+  - 75ed937689aa
   - 80074b842ebd
   - 9452bddf21bd
   - 9ac0b78c6b6d
   - b0c31e126fa1
-  - b7c7c9da1f82
   - c72131b8fc7a
   - d6b8103c909c
   - dde13d557dc4
@@ -1224,9 +1238,9 @@ tools:
   - 74adae8d7b0f
   - 9e0e31bd8392
   - a79e439ac817
+  - a88c21ab1cf1
   - dd786bc16fdb
   - e918f33f7d4f
-  - f02b9a8fd24c
   - fcadeadd51ae
   tool_panel_section_label: Machine Learning
 - name: sklearn_fitted_model_eval
@@ -1354,8 +1368,8 @@ tools:
   - 2468c4e3baed
   - 27903ce9b4be
   - 37e193b3fdd7
-  - 3f47455838a9
   - 4bbaf77573ef
+  - 6005522c68a0
   - 772db6f8bc24
   - 7dd3fb35904f
   - 86d4c2b66e16
@@ -1393,8 +1407,8 @@ tools:
   - 2d7016b3ae92
   - 3af626081467
   - 435592ba3087
-  - 7f782e69afd0
   - 8a82f0a52e73
+  - a769c525958e
   - c716b8c86c5d
   - f06ad033c114
   - fbf485fc2d30
@@ -1425,13 +1439,13 @@ tools:
   - 04b160a26690
   - 3bdb5b6c8ee8
   - 4ba68dd788b3
+  - 64f5a8bc84ec
   - 6cf2a66c46f1
   - 7068b5fcd623
   - 86a086d2bbed
   - 86c5b627ddb6
   - 871db13f0b04
   - ab2c393080f9
-  - ac87f91582d3
   - cb2cfcaf6ba8
   - e6af850a1675
   - e6f4d3d9058c
